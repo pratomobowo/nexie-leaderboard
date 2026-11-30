@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T09:18:10+00:00",
+  "updated_at": "2026-11-30T10:18:08+00:00",
   "rules": {
     "point_per_correct": 10,
     "speed_bonus": 5,
@@ -68,14 +68,14 @@
       "correct": 23
     },
     {
+      "name": "~",
+      "points": 370,
+      "correct": 22
+    },
+    {
       "name": "satria",
       "points": 360,
       "correct": 23
-    },
-    {
-      "name": "~",
-      "points": 360,
-      "correct": 21
     },
     {
       "name": "vin",
