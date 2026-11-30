@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T12:38:10+00:00",
+  "updated_at": "2026-11-30T09:01:12+00:00",
   "rules": {
     "point_per_correct": 10,
     "speed_bonus": 5,
@@ -9,13 +9,13 @@
   "scores": [
     {
       "name": "Dausat",
-      "points": 465,
-      "correct": 25
+      "points": 480,
+      "correct": 26
     },
     {
       "name": "ZetZet",
-      "points": 455,
-      "correct": 26
+      "points": 465,
+      "correct": 27
     },
     {
       "name": "v4lentinee",
@@ -24,8 +24,8 @@
     },
     {
       "name": "Alfikry",
-      "points": 425,
-      "correct": 24
+      "points": 435,
+      "correct": 25
     },
     {
       "name": "PanggilAjaAnwar",
@@ -35,6 +35,11 @@
     {
       "name": "Sèe",
       "points": 425,
+      "correct": 23
+    },
+    {
+      "name": "Lu Chen",
+      "points": 410,
       "correct": 23
     },
     {
@@ -48,14 +53,9 @@
       "correct": 24
     },
     {
-      "name": "Lu Chen",
-      "points": 395,
-      "correct": 22
-    },
-    {
       "name": "NasiGorengKuah",
-      "points": 375,
-      "correct": 23
+      "points": 385,
+      "correct": 24
     },
     {
       "name": "Xiao an",
@@ -133,6 +133,11 @@
       "correct": 3
     },
     {
+      "name": "</p4mngks>",
+      "points": 70,
+      "correct": 4
+    },
+    {
       "name": "Rayy",
       "points": 70,
       "correct": 3
@@ -140,11 +145,6 @@
     {
       "name": "iyy",
       "points": 60,
-      "correct": 3
-    },
-    {
-      "name": "</p4mngks>",
-      "points": 55,
       "correct": 3
     },
     {
@@ -198,6 +198,11 @@
       "correct": 4
     },
     {
+      "name": "꧁𓊈𒆜Xiao an𒆜𓊉꧂",
+      "points": 35,
+      "correct": 2
+    },
+    {
       "name": "Rizki STEI-K'26",
       "points": 30,
       "correct": 3
@@ -219,11 +224,6 @@
     },
     {
       "name": "amamume",
-      "points": 25,
-      "correct": 1
-    },
-    {
-      "name": "꧁𓊈𒆜Xiao an𒆜𓊉꧂",
       "points": 25,
       "correct": 1
     },
