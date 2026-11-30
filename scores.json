@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T10:18:08+00:00",
+  "updated_at": "2026-11-30T11:18:08+00:00",
   "rules": {
     "point_per_correct": 10,
     "speed_bonus": 5,
@@ -43,14 +43,14 @@
       "correct": 25
     },
     {
+      "name": "ghaisn",
+      "points": 415,
+      "correct": 25
+    },
+    {
       "name": "Lu Chen",
       "points": 410,
       "correct": 23
-    },
-    {
-      "name": "ghaisn",
-      "points": 405,
-      "correct": 24
     },
     {
       "name": "NasiGorengKuah",
@@ -84,8 +84,8 @@
     },
     {
       "name": "yudd",
-      "points": 295,
-      "correct": 18
+      "points": 305,
+      "correct": 19
     },
     {
       "name": "AFIFI pplg 1",
