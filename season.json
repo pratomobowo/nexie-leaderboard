@@ -1,97 +1,109 @@
 {
- "season": "November 2026",
+ "season": "December 2026",
  "baseline": {
   "Dausat": {
-   "points": 215,
-   "correct": 11
-  },
-  "PanggilAjaAnwar": {
-   "points": 195,
-   "correct": 10
+   "points": 480,
+   "correct": 26
   },
   "ZetZet": {
-   "points": 185,
-   "correct": 11
+   "points": 465,
+   "correct": 27
   },
   "v4lentinee": {
-   "points": 180,
-   "correct": 11
+   "points": 450,
+   "correct": 27
   },
   "Alfikry": {
-   "points": 175,
-   "correct": 10
-  },
-  "i": {
-   "points": 175,
-   "correct": 10
-  },
-  "RAFA D": {
-   "points": 165,
-   "correct": 9
+   "points": 435,
+   "correct": 25
   },
   "Sèe": {
-   "points": 165,
-   "correct": 9
+   "points": 435,
+   "correct": 24
   },
-  "ghaisn": {
-   "points": 150,
-   "correct": 9
-  },
-  "AFIFI pplg 1": {
-   "points": 145,
-   "correct": 9
-  },
-  "Xiao an": {
-   "points": 145,
-   "correct": 9
+  "PanggilAjaAnwar": {
+   "points": 425,
+   "correct": 24
   },
   "alya": {
-   "points": 145,
-   "correct": 9
+   "points": 420,
+   "correct": 25
   },
-  "E=MC²": {
-   "points": 125,
-   "correct": 8
-  },
-  "Nisha": {
-   "points": 125,
-   "correct": 7
-  },
-  "~": {
-   "points": 125,
-   "correct": 7
+  "ghaisn": {
+   "points": 415,
+   "correct": 25
   },
   "Lu Chen": {
-   "points": 120,
-   "correct": 7
+   "points": 410,
+   "correct": 23
   },
   "NasiGorengKuah": {
-   "points": 110,
-   "correct": 7
+   "points": 385,
+   "correct": 24
+  },
+  "E=MC²": {
+   "points": 375,
+   "correct": 23
+  },
+  "Xiao an": {
+   "points": 375,
+   "correct": 23
+  },
+  "~": {
+   "points": 370,
+   "correct": 22
   },
   "satria": {
-   "points": 95,
-   "correct": 7
+   "points": 360,
+   "correct": 23
   },
   "vin": {
-   "points": 90,
-   "correct": 6
+   "points": 340,
+   "correct": 22
   },
   "yudd": {
-   "points": 90,
-   "correct": 5
+   "points": 305,
+   "correct": 19
+  },
+  "AFIFI pplg 1": {
+   "points": 280,
+   "correct": 17
+  },
+  "Nisha": {
+   "points": 280,
+   "correct": 17
+  },
+  "i": {
+   "points": 250,
+   "correct": 15
+  },
+  "p4mungkas": {
+   "points": 205,
+   "correct": 12
+  },
+  "RAFA D": {
+   "points": 185,
+   "correct": 11
   },
   "Acdd.": {
    "points": 80,
    "correct": 5
   },
-  "p4mungkas": {
+  "Rasyid": {
    "points": 75,
    "correct": 5
+  },
+  "peltod": {
+   "points": 75,
+   "correct": 6
   },
   "--": {
    "points": 70,
    "correct": 3
+  },
+  "</p4mngks>": {
+   "points": 70,
+   "correct": 4
   },
   "Rayy": {
    "points": 70,
@@ -101,9 +113,9 @@
    "points": 60,
    "correct": 3
   },
-  "peltod": {
-   "points": 60,
-   "correct": 5
+  "diego0oo": {
+   "points": 55,
+   "correct": 4
   },
   "...4906": {
    "points": 50,
@@ -141,19 +153,15 @@
    "points": 40,
    "correct": 4
   },
-  "Rasyid": {
+  "꧁𓊈𒆜Xiao an𒆜𓊉꧂": {
    "points": 35,
-   "correct": 3
+   "correct": 2
   },
   "Rizki STEI-K'26": {
    "points": 30,
    "correct": 3
   },
   "dera gj(ganteng juga)": {
-   "points": 30,
-   "correct": 3
-  },
-  "diego0oo": {
    "points": 30,
    "correct": 3
   },
@@ -242,6 +250,10 @@
    "correct": 1
   },
   "Fitria Teknik": {
+   "points": 10,
+   "correct": 1
+  },
+  "M.R": {
    "points": 10,
    "correct": 1
   },
